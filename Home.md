@@ -7,7 +7,9 @@ The application is hosted with SymfonyCloud at:
 https://livegene.ilri.org
 
 There are 3 main parts:
-
+- /#/ -> frontend application with data visualisations
+- /api -> REST API for accessing the data programmatically
+- /admin -> admin area for managing the data
 
 
 ***
@@ -31,3 +33,5 @@ There are the following entities in the application:
 * SamplingDocumentation
 * SamplingDocumentType
 * Expenditure
+
+![drawing](https://github.com/ilri/livegene/raw/master/docs/assets/drawing.png)
