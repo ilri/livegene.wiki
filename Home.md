@@ -1,6 +1,13 @@
-# ILRI **Live**stock **Gene**tics
+# ILRI *Live*stock *Gene*tics
 
 LiveGene is an application for managing the projects, sampling activities, and their associated data, at ILRI.
+
+The application is hosted with SymfonyCloud at:
+
+https://livegene.ilri.org
+
+There are 3 main parts:
+
 
 
 ***
