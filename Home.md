@@ -6,6 +6,9 @@ The application is hosted with SymfonyCloud at:
 
 https://livegene.ilri.org
 
+***
+## Application structure
+
 There are 3 main parts:
 - /#/ -> frontend application with data visualisations
 - /api -> REST API for accessing the data programmatically
@@ -37,3 +40,7 @@ There are the following entities in the application:
 The following graphic visualises the relations between the entities.
 
 ![drawing](https://github.com/ilri/livegene/blob/master/docs/assets/drawing.png)
+
+### Relationships
+
+The **Project** is the central entity in the model. A _project_ has an _ILRI code_, a _short name_ and a _full name_. It is funded by a _donor_ (**Organisation**), has a _principal investigator_ (**StaffMember**) and _partnerships_ of different _partnership types_ with one or more _partners_ (**Organisation**). Beyond that there are other properties describing the _project_, as well further relationships to other entities.
