@@ -34,4 +34,6 @@ There are the following entities in the application:
 * SamplingDocumentType
 * Expenditure
 
-![drawing](https://github.com/ilri/livegene/raw/master/docs/assets/drawing.png)
+The following graphic visualises the relations between the entities.
+
+![drawing](https://github.com/ilri/livegene/blob/master/docs/assets/drawing.png)
