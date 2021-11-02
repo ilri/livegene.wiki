@@ -44,3 +44,5 @@ The following graphic visualises the relations between the entities.
 ### Relationships
 
 The **Project** is the central entity in the model. A _project_ has an _ILRI code_, a _short name_ and a _full name_. It is funded by a _donor_ (**Organisation**), has a _principal investigator_ (**StaffMember**) and _partnerships_ of different _partnership types_ with one or more _partners_ (**Organisation**). Beyond that there are other properties describing the _project_, as well further relationships to other entities.
+
+Another important entity is **SamplingActivity**. It is central to all things revolving around the sampling management. Many **SamplingDocumentation** items can be linked to a **SamplingActivity**, which is related to **Project**, any number of **AnimalSpecies**, one or more **Organisation** and takes place in a **Country**.
