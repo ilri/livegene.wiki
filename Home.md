@@ -10,9 +10,9 @@ https://livegene.ilri.org
 ## Application structure
 
 There are 3 main parts:
-- /#/ -> frontend application with data visualisations
-- /api -> REST API for accessing the data programmatically
-- /admin -> admin area for managing the data
+- [/#/](https://livegene.ilri.org/#/) -> frontend application with data visualisations
+- [/api](https://livegene.ilri.org/api) -> REST API for accessing the data programmatically
+- [/admin](https://livegene.ilri.org/admin) -> admin area for managing the data
 
 
 ***
