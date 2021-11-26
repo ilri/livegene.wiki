@@ -48,4 +48,4 @@ The **Project** is the central entity in the model. A _project_ has an _ILRI cod
 Another important entity is **SamplingActivity**. It is central to all things revolving around the sampling management. Many **SamplingDocumentation** items can be linked to a **SamplingActivity**, which is related to **Project**, any number of **AnimalSpecies**, one or more **Organisation** and takes place in a **Country**.
 
 
-[How to use the Admin?](https://github.com/ilri/livegene/wiki/How-to-use-the-Admin%3F)
+[How to use the Admin?](How-to-use-the-Admin%3F)
