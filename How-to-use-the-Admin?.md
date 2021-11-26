@@ -7,3 +7,5 @@ If you have only read access then you can list the entries or show single entry.
 When you list all entries of one entity you have the possibility to search using different filters.
 
 All changes that are performed in the admin are audited. You can track the changes and see who and when did what.
+
+[Home](Home)
