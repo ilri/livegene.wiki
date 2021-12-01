@@ -16,4 +16,8 @@ By click on "Add new", which is available in few different places, you can open 
 
 When you are in the list view, for every entry there are buttons "Show" and "Edit" in the last column (depending on your permissions). They allow you to view all details for the entry or edit it.
 
+## Special action for Sampling Documentations
+
+There is a special action "Add many" for Sampling Documentations. This was intended for multiple upload of documents of the same Sampling Document Type belonging to one Sampling Activity. After expanding the Sampling Documentation entity with the properties `country`, `startDate` and `endDate`, this action might not work as desired. Please use it with prudence.
+
 [Home](Home)
