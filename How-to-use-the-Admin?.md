@@ -18,6 +18,6 @@ When you are in the list view, for every entry there are buttons "Show" and "Edi
 
 ## Special action for Sampling Documentations
 
-There is a special action "Add many" for Sampling Documentations. This was intended for multiple upload of documents of the same Sampling Document Type belonging to one Sampling Activity. After expanding the Sampling Documentation entity with the properties `country`, `startDate` and `endDate`, this action might not work as desired. Please use it with prudence.
+There is a special action "Add many" for Sampling Documentations. This was intended for multiple upload of documents of the same Sampling Document Type belonging to one Sampling Activity. After expanding the Sampling Documentation entity with the properties `country`, `startDate` and `endDate`, this action might not work as desired. Please use it with prudence. If you use it, then please make sure to edit the Sampling Documentation entries afterwards and provide information on the above mentioned properties.
 
 [Home](Home)
