@@ -12,3 +12,8 @@ Organisations from non-English speaking countries often have local names. This c
 
 In the field **Link** you should provide the homepage address of the organisation.
 
+We'd like to include the organisation logos too. For this purpose, a link pointing to the logo should be provided in the field **logo URL**. Usually, you can find the logo on the website of the organisation. Otherwise, the logo can be found through Google Images. Click with the right mouse button on it, and select the option "Copy image link" (this can differ depending on the browser). Then paste the value in the before mentioned field **logo URL**.
+
+We have implemented validation to check that the **Link** and the **logo URL** are indeed accessible, and the latter is an image. Sometimes, however, even correct images will be refused, for example from WikiMedia, due to their access policies.
+
+If the logo has very light colours or is even completely white, then it won't be visible. In this case you can choose a background colour. The RGB values (Red, Greeen, Blue) for white colour are 255, 255, 255 and for black colour are 0, 0, 0. You can use the slider and colour picker to find an adequate colour.
