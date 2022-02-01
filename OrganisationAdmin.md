@@ -17,3 +17,6 @@ We'd like to include the organisation logos too. For this purpose, a link pointi
 We have implemented validation to check that the **Link** and the **logo URL** are indeed accessible, and the latter is an image. Sometimes, however, even correct images will be refused, for example from WikiMedia, due to their access policies.
 
 If the logo has very light colours or is even completely white, then it won't be visible. In this case you can choose a background colour. The RGB values (Red, Greeen, Blue) for white colour are 255, 255, 255 and for black colour are 0, 0, 0. You can use the slider and colour picker to find an adequate colour.
+
+The application saves the logo and uses it for displaying wherever it is required. However, the logo URL might stop working, one of the common reasons being the organisation has changed its design. The application will check continuously if the logo URLs are valid. If any logo URL becomes invalid, it will be marked with red "no" in the list view. In this case you should investigate that entry and update the logo URL with a valid value.
+If you can't find a valid logo URL and don't want to keep the old logo, you can delete the logo URL and leave it empty, then update the entry. This will clear the logo.
